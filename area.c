@@ -10,3 +10,4 @@ int main()
     printf("Area: %.2f",area);
     return 0;
 }
+//code will calc area of circle using radius provided by user
